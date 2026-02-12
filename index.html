@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="title">Choose Your Plan</h1>
+
+    <div class="pricing-container">
+      <div class="card" data-plan="Basic" data-price="₹199">
+        <h2>Basic</h2>
+        <p class="price">₹199 / month</p>
+        <ul>
+          <li>✔ 1 Website</li>
+          <li>✔ 1GB Storage</li>
+          <li>✔ Basic Support</li>
+        </ul>
+        <button>Select</button>
+      </div>
+
+      <div class="card" data-plan="Standard" data-price="₹499">
+        <h2>Standard</h2>
+        <p class="price">₹499 / month</p>
+        <ul>
+          <li>✔ 5 Websites</li>
+          <li>✔ 10GB Storage</li>
+          <li>✔ Priority Support</li>
+        </ul>
+        <button>Select</button>
+      </div>
+
+      <div class="card" data-plan="Premium" data-price="₹999">
+        <h2>Premium</h2>
+        <p class="price">₹999 / month</p>
+        <ul>
+          <li>✔ Unlimited Websites</li>
+          <li>✔ 100GB Storage</li>
+          <li>✔ 24/7 Support</li>
+        </ul>
+        <button>Select</button>
+      </div>
+    </div>
+
+    <div class="summary">
+      <h2>Selected Plan</h2>
+      <p>Plan: <span id="selected-plan">None</span></p>
+      <p>Price: <span id="selected-price">₹0</span></p>
+    </div>
+
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="script.js" />
+  </body>
+</html>
